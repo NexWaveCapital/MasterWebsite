@@ -1,0 +1,7 @@
+# Do not index Cloudflare-generated deployment hostnames.
+# The public custom domain remains indexable.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
